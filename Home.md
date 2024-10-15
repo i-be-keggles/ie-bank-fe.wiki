@@ -72,12 +72,24 @@ These three modules will be combined to deploy smoothly into an Azure cloud envi
 
 # Software modelling
 ### Use Case and Sequential model
+![UseCaseSequenceDiagram](https://github.com/user-attachments/assets/df4e78a5-d3b1-4a23-ba10-a65b27224f9f)
 ### Entity relationship diagram
+![erd](https://github.com/user-attachments/assets/7cb411b0-b36b-4072-b891-4972b2a38121)
+
 ### Data flow diagram
+![logical-design-ie-bank](https://github.com/user-attachments/assets/e8e80ce0-95b9-4175-aff5-707349824171)
+
 
 # Design
 ### Infrastructure Architecture design
+![Infrrastructure](https://github.com/user-attachments/assets/ef9f4ee7-692a-4d80-9645-892b22fe5bca)
+
+
 ### GUI mockups
+![Buttons](https://github.com/user-attachments/assets/f2cf0d14-0c46-4ff8-8337-987915669c7a)
+![GUIAccounts](https://github.com/user-attachments/assets/e94b64a1-737b-4938-96df-c75f0d264f45)
+
+
 ### Environments design
 - Development falls into two environments: local development: `dev` and user accpetance testing: `uat`.
 - `dev` is used for anything and everything development related - build, run, test, check, until the software works as expected, meets all feature requirements, and satisfies security guidelines.
